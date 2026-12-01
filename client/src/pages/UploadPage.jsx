@@ -243,14 +243,12 @@ export default function UploadPage({ onAnalysisComplete }) {
           <div className="flex items-center gap-2.5">
             <span className="relative flex h-3 w-3">
               <span
-                className={`animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 ${
-                  hasCheckedAll ? 'bg-emerald-500' : 'bg-red-500'
-                }`}
+                className={`animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 ${hasCheckedAll ? 'bg-emerald-500' : 'bg-red-500'
+                  }`}
               />
               <span
-                className={`relative inline-flex rounded-full h-3 w-3 ${
-                  hasCheckedAll ? 'bg-emerald-500' : 'bg-red-500'
-                }`}
+                className={`relative inline-flex rounded-full h-3 w-3 ${hasCheckedAll ? 'bg-emerald-500' : 'bg-red-500'
+                  }`}
               />
             </span>
             <div>
@@ -279,11 +277,10 @@ export default function UploadPage({ onAnalysisComplete }) {
           <button
             onClick={handleCheckBeforeUsage}
             disabled={isCheckingUsage}
-            className={`px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm transition-all duration-300 disabled:opacity-60 cursor-pointer ${
-              !hasCheckedAll && !isCheckingUsage
+            className={`px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm transition-all duration-300 disabled:opacity-60 cursor-pointer ${!hasCheckedAll && !isCheckingUsage
                 ? 'animate-pulse ring-4 ring-red-500/20 hover:scale-[1.02]'
                 : 'hover:scale-[1.01]'
-            }`}
+              }`}
             style={{
               backgroundColor: hasCheckedAll ? '#16A34A' : 'var(--accent)',
               color: '#FFFFFF',
@@ -322,13 +319,13 @@ export default function UploadPage({ onAnalysisComplete }) {
                   border: isVerified
                     ? '1.5px solid #38A169'
                     : isCurrentChecking
-                    ? '1.5px solid #D69E2E'
-                    : `1px solid ${border}`,
+                      ? '1.5px solid #D69E2E'
+                      : `1px solid ${border}`,
                   boxShadow: isVerified
                     ? '0 4px 14px rgba(56,161,105,0.15)'
                     : isCurrentChecking
-                    ? '0 4px 14px rgba(214,158,46,0.2)'
-                    : 'none',
+                      ? '0 4px 14px rgba(214,158,46,0.2)'
+                      : 'none',
                   transform: isVerified || isCurrentChecking ? 'scale(1.01)' : 'scale(1)',
                 }}
               >
@@ -339,8 +336,8 @@ export default function UploadPage({ onAnalysisComplete }) {
                       backgroundColor: isVerified
                         ? 'rgba(56,161,105,0.18)'
                         : isCurrentChecking
-                        ? 'rgba(214,158,46,0.18)'
-                        : bg,
+                          ? 'rgba(214,158,46,0.18)'
+                          : bg,
                       border: `1px solid ${isVerified ? '#38A169' : isCurrentChecking ? '#D69E2E' : border}`,
                       color: isVerified ? '#38A169' : isCurrentChecking ? '#D69E2E' : color,
                     }}
